@@ -118,6 +118,7 @@ export default defineConfig(({ mode }) => {
         },
       })
     ],
+    base: '/greenroofatlas/',
     server: {
       port: 5173,
       strictPort: false,
